@@ -1,0 +1,54 @@
+.page { background: var(--bg-light); min-height: 80vh; padding-bottom: 60px; }
+.title { font-size: 2.5rem; font-weight: 800; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; padding-top: 40px; }
+.backLink { color: var(--text-gray); font-size: 0.9rem; }
+.backLink:hover { color: var(--primary); }
+
+.layout { display: grid; grid-template-columns: 1fr 400px; gap: 40px; margin-bottom: 60px; }
+.itemsList { display: flex; flex-direction: column; gap: 20px; }
+.cartItem { background: white; border-radius: 12px; padding: 20px; display: flex; align-items: center; gap: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.itemImage img { width: 100px; height: 100px; object-fit: contain; border-radius: 8px; background: #f5f5f5; }
+.itemInfo { flex: 1; }
+.itemInfo h3 { font-size: 1.1rem; margin-bottom: 12px; font-weight: 600; }
+.qtyControls { display: flex; align-items: center; gap: 12px; background: #f5f5f5; padding: 6px 12px; border-radius: 8px; width: fit-content; }
+.qtyControls button { background: none; border: none; font-size: 1.2rem; cursor: pointer; padding: 0 5px; }
+.qtyControls button:disabled { opacity: 0.3; cursor: not-allowed; }
+.qtyControls span { font-weight: 600; min-width: 20px; text-align: center; }
+.itemPrice { display: flex; flex-direction: column; align-items: flex-end; min-width: 100px; }
+.current { font-size: 1.3rem; font-weight: 700; }
+.removeBtn { background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #999; padding: 10px; }
+.removeBtn:hover { color: #e53935; }
+
+.orderForm { background: white; border-radius: 12px; padding: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); height: fit-content; position: sticky; top: 100px; }
+.summary { margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+.summary h2 { font-size: 1.3rem; margin-bottom: 15px; font-weight: 700; }
+.row { color: var(--text-gray); margin-bottom: 10px; }
+.totalRow { display: flex; justify-content: space-between; align-items: center; font-size: 1.1rem; font-weight: 600; }
+.totalPrice { font-size: 2rem; font-weight: 800; }
+.form { display: flex; flex-direction: column; gap: 15px; }
+.field { display: flex; flex-direction: column; gap: 5px; }
+.input { padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; outline: none; }
+.input:focus { border-color: var(--primary); }
+.err { color: #e53935; font-size: 0.85rem; }
+.submitBtn { width: 100%; padding: 14px; background: var(--primary); color: white; border-radius: 8px; font-weight: 600; font-size: 1rem; }
+.submitBtn:hover { background: var(--primary-dark); }
+.submitBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.emptyText { font-size: 1.2rem; color: var(--text-gray); margin: 20px 0 30px; }
+.continueBtn { padding: 14px 28px; background: var(--primary); color: white; border-radius: 8px; font-weight: 600; font-size: 1rem; }
+.continueBtn:hover { background: var(--primary-dark); }
+
+.modalOverlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; backdrop-filter: blur(2px); }
+.modal { background: var(--primary); color: white; padding: 40px; border-radius: 12px; width: 90%; max-width: 400px; text-align: center; position: relative; }
+.closeBtn { position: absolute; top: 15px; right: 15px; background: none; border: none; color: white; font-size: 1.2rem; cursor: pointer; }
+.modalTitle { font-size: 1.8rem; margin-bottom: 15px; font-weight: 700; }
+.modalText { font-size: 1rem; line-height: 1.5; margin-bottom: 25px; opacity: 0.95; }
+.modalBtn { background: white; color: var(--primary); padding: 14px; border-radius: 8px; font-weight: 600; width: 100%; font-size: 1rem; }
+.modalBtn:hover { background: #f0f0f0; }
+
+.blurred { filter: blur(3px); pointer-events: none; }
+.successMsg { text-align: center; padding: 30px 0; }
+.successMsg h3 { font-size: 1.5rem; margin-bottom: 15px; }
+.successMsg p { color: #666; margin-bottom: 20px; }
+
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .orderForm { position: static; } }

@@ -1,0 +1,141 @@
+.page { padding-bottom: 60px; }
+
+.hero { position: relative; height: 500px; border-radius: 0 0 40px 40px; overflow: hidden; margin-bottom: 60px; display: flex; align-items: center; }
+.heroBg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.heroOverlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.2) 60%, transparent 100%); }
+.heroContent { position: relative; z-index: 2; color: white; max-width: 600px; }
+.heroContent h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; font-weight: 800; }
+.heroContent p { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
+.heroBtn { background: var(--primary); color: white; padding: 16px 32px; border-radius: 50px; font-weight: 700; font-size: 1.1rem; display: inline-block; }
+.heroBtn:hover { background: var(--primary-dark); }
+
+.section { margin-bottom: 60px; }
+.sectionHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.sectionHeader h2 { font-size: 2rem; font-weight: 800; }
+.link { color: var(--primary); font-weight: 600; }
+
+.catGrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.catCard { position: relative; height: 260px; border-radius: var(--radius-lg); overflow: hidden; text-decoration: none; color: white; }
+.catCard img { width: 100%; height: 100%; object-fit: cover; }
+.catOverlay { position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); display: flex; justify-content: space-between; align-items: flex-end; }
+.catTitle { font-weight: 700; font-size: 1.1rem; }
+
+.promoBanner { background: var(--primary); border-radius: var(--radius-lg); padding: 50px; display: flex; align-items: center; justify-content: space-between; color: white; margin-bottom: 60px; }
+.promoText h2 { font-size: 2.8rem; font-weight: 800; line-height: 1.2; margin-bottom: 20px; }
+.promoBtn { background: white; color: var(--primary); padding: 12px 24px; border-radius: 50px; font-weight: 600; display: inline-block; }
+.promoImg { max-height: 250px; object-fit: contain; }
+
+.productsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; }
+.loader { text-align: center; padding: 80px; font-size: 1.5rem; }
+
+@media (max-width: 1000px) { .catGrid { grid-template-columns: repeat(3, 1fr); } .productsGrid { grid-template-columns: repeat(2, 1fr); } .promoBanner { flex-direction: column; text-align: center; } }
+@media (max-width: 600px) { .catGrid { grid-template-columns: repeat(2, 1fr); } .heroContent h1 { font-size: 2.5rem; } }
+
+.promoBanner {
+  background: #2E7D32;
+  border-radius: var(--radius-lg);
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  margin-bottom: 60px;
+  overflow: hidden; 
+  position: relative;
+  min-height: 450px; 
+}
+.promoImageWrapper {
+  position: absolute; 
+  left: 0;
+  bottom: 0; 
+  width: 50%; 
+  height: 100%;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: center;
+  pointer-events: none; 
+}
+.promoImg {
+  max-width: 110%; 
+  max-height: 420px; 
+  width: auto;
+  object-fit: contain;
+  display: block;
+  margin-bottom: -10px; 
+}
+.promoContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  z-index: 2;
+  margin-left: 55%; 
+  max-width: 500px; 
+}
+.promoTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.promoForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.promoInput {
+  width: 100%;
+  padding: 18px 20px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.promoInput::placeholder { color: rgba(255,255,255,0.7); }
+.promoInput:focus { border-color: white; background: rgba(255,255,255,0.1); }
+
+.promoSubmitBtn {
+  width: 100%;
+  padding: 18px;
+  background: white;
+  color: #2E7D32;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.catIconSvg {
+  width: 24px;
+  height: 24px;
+  color: white; 
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .promoBanner { 
+    flex-direction: column; 
+    text-align: center; 
+    padding: 40px 20px;
+    min-height: auto;
+  }
+  .promoImageWrapper { 
+    position: relative; 
+    width: 100%; 
+    margin-bottom: 20px; 
+  }
+  .promoImg { max-height: 250px; margin-bottom: 0; }
+  .promoContent { 
+    margin-left: 0; 
+    align-items: center; 
+    max-width: 100%; 
+  }
+  .promoTitle { font-size: 2.2rem; }
+}

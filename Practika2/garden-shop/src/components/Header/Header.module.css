@@ -1,0 +1,43 @@
+.header {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.container { display: flex; justify-content: space-between; align-items: center; }
+
+.logo { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  font-size: 1.4rem; 
+  font-weight: 800; 
+  color: var(--primary-dark); 
+  text-decoration: none;
+}
+
+.logoImg { height: 32px; width: auto; }
+
+.nav { display: flex; gap: 30px; }
+.nav a { font-weight: 500; color: var(--text-gray); font-size: 0.95rem; }
+.nav a:hover, .nav a.active { color: var(--primary); }
+
+.cart { 
+  display: flex; 
+  align-items: center; 
+  position: relative; 
+  color: var(--text-dark); 
+}
+.cart svg { width: 26px; height: 26px; } 
+
+.badge {
+  position: absolute; top: -6px; right: -8px;
+  background: var(--primary); color: white;
+  font-size: 10px; font-weight: bold;
+  width: 16px; height: 16px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
